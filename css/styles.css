@@ -1,0 +1,70 @@
+:root {
+  --color-cream: #f7f1e8;
+  --color-coffee: #3b251c;
+  --color-terracotta: #a64b2a;
+  --color-sand: #ead8c5;
+  --color-white: #fff;
+  --font-heading: Georgia, serif;
+  --font-body: Arial, sans-serif;
+}
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 32rem;
+  padding: 4rem 1.5rem;
+  overflow: hidden;
+  box-sizing: border-box;
+  color: var(--color-coffee);
+  background: var(--color-cream);
+  font-family: var(--font-body);
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 39rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2.75rem, 10vw, 4.75rem);
+  line-height: 1.08;
+}
+
+.hero p {
+  max-width: 29rem;
+  margin: 1.5rem 0 2rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.hero__button {
+  display: inline-block;
+  padding: 1rem 1.5rem;
+  border-radius: 0.375rem;
+  color: var(--color-white);
+  background: var(--color-terracotta);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hero__button:hover {
+  background: var(--color-coffee);
+}
+
+.hero__button:focus-visible {
+  outline: 3px solid var(--color-coffee);
+  outline-offset: 4px;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    min-height: 38rem;
+    padding: 6rem 8%;
+    background: radial-gradient(circle at 85% 50%, var(--color-sand) 0 15%, transparent 15.1%),
+      var(--color-cream);
+  }
+}
